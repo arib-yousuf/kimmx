@@ -1,0 +1,236 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@plugin "tailwindcss-animate";
+
+@custom-variant dark (&:is(.dark *));
+
+@font-face {
+  font-family: "Noto Sans";
+  src: url("../public/fonts/NotoSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  src: url("../public/fonts/NotoSans-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  src: url("../public/fonts/NotoSans-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  src: url("../public/fonts/NotoSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* AUTO-GENERATED – TAILWIND V4 TOKENS */
+@theme inline {
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary-container: var(--on-primary-container);
+  --color-primary-fixed: var(--primary-fixed);
+  --color-primary-fixed-dim: var(--primary-fixed-dim);
+  --color-on-primary-fixed: var(--on-primary-fixed);
+  --color-on-primary-fixed-variant: var(--on-primary-fixed-variant);
+  --color-secondary: var(--secondary);
+  --color-on-secondary: var(--on-secondary);
+  --color-secondary-container: var(--secondary-container);
+  --color-on-secondary-container: var(--on-secondary-container);
+  --color-secondary-fixed: var(--secondary-fixed);
+  --color-secondary-fixed-dim: var(--secondary-fixed-dim);
+  --color-on-secondary-fixed: var(--on-secondary-fixed);
+  --color-on-secondary-fixed-variant: var(--on-secondary-fixed-variant);
+  --color-neon-green: var(--neon-green);
+  --color-green: var(--green);
+  --color-yellow: var(--yellow);
+  --color-yellow-soft: var(--yellow-soft);
+  --color-red: var(--red);
+  --color-mint: var(--mint);
+  --color-blue: var(--blue);
+  --color-pink: var(--pink);
+  --color-purple: var(--purple);
+  --color-petrol: var(--petrol);
+  --color-leaf: var(--leaf);
+  --color-orange: var(--orange);
+  --color-error: var(--error);
+  --color-on-error: var(--on-error);
+  --color-error-container: var(--error-container);
+  --color-on-error-container: var(--on-error-container);
+  --color-warning: var(--warning);
+  --color-on-warning: var(--on-warning);
+  --color-warning-container: var(--warning-container);
+  --color-on-warning-container: var(--on-warning-container);
+  --color-success: var(--success);
+  --color-on-success: var(--on-success);
+  --color-success-container: var(--success-container);
+  --color-on-success-container: var(--on-success-container);
+  --color-info: var(--info);
+  --color-on-info: var(--on-info);
+  --color-info-cointainer: var(--info-cointainer);
+  --color-on-info-container: var(--on-info-container);
+  --color-surface-dim: var(--surface-dim);
+  --color-on-primary-8: var(--on-primary-8);
+  --color-on-primary-10: var(--on-primary-10);
+  --color-on-primary-16: var(--on-primary-16);
+  --color-on-primary-50: var(--on-primary-50);
+  --color-primary-on-surface-8: var(--primary-on-surface-8);
+  --color-primary-on-surface-10: var(--primary-on-surface-10);
+  --color-primary-on-surface-16: var(--primary-on-surface-16);
+  --color-on-secondary-8: var(--on-secondary-8);
+  --color-on-secondary-10: var(--on-secondary-10);
+  --color-on-secondary-16: var(--on-secondary-16);
+  --color-on-secondary-container-8: var(--on-secondary-container-8);
+  --color-on-secondary-container-10: var(--on-secondary-container-10);
+  --color-on-secondary-container-16: var(--on-secondary-container-16);
+  --color-on-tertiary-8: var(--on-tertiary-8);
+  --color-on-tertiary-10: var(--on-tertiary-10);
+  --color-on-tertiary-16: var(--on-tertiary-16);
+  --color-on-tertiary-container-8: var(--on-tertiary-container-8);
+  --color-on-tertiary-container-10: var(--on-tertiary-container-10);
+  --color-on-tertiary-container-16: var(--on-tertiary-container-16);
+  --color-on-surface-8: var(--on-surface-8);
+  --color-on-surface-10: var(--on-surface-10);
+  --color-on-surface-16: var(--on-surface-16);
+  --color-on-surface-variant-8: var(--on-surface-variant-8);
+  --color-on-surface-variant-10: var(--on-surface-variant-10);
+  --color-on-surface-variant-16: var(--on-surface-variant-16);
+  --color-shadow-15: var(--shadow-15);
+  --color-shadow-30: var(--shadow-30);
+  --color-surface: var(--surface);
+  --color-surface-bright: var(--surface-bright);
+  --color-surface-container-lowest: var(--surface-container-lowest);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-high: var(--surface-container-high);
+  --color-surface-container-highest: var(--surface-container-highest);
+  --color-on-surface: var(--on-surface);
+  --color-on-surface-variant: var(--on-surface-variant);
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+  --color-inverse-surface: var(--inverse-surface);
+  --color-inverse-on-surface: var(--inverse-on-surface);
+  --color-inverse-primary: var(--inverse-primary);
+  --color-scrim: var(--scrim);
+  --color-shadow: var(--shadow);
+}
+
+:root {
+  --font-app: "Noto Sans";
+  --primary: #135fad;
+  --on-primary: #ffffff;
+  --primary-container: #a3c9ff;
+  --on-primary-container: #00315c;
+  --primary-fixed: #d3e3ff;
+  --primary-fixed-dim: #a3c9ff;
+  --on-primary-fixed: #001c39;
+  --on-primary-fixed-variant: #004882;
+  --secondary: #495965;
+  --on-secondary: #ffffff;
+  --secondary-container: #b8c9d7;
+  --on-secondary-container: #22323d;
+  --secondary-fixed: #d4e5f3;
+  --secondary-fixed-dim: #b8c9d7;
+  --on-secondary-fixed: #0d1d28;
+  --on-secondary-fixed-variant: #394954;
+  --neon-green: #b2f108;
+  --green: #bdffb4;
+  --yellow: #f9ee9b;
+  --yellow-soft: #fefed6;
+  --red: #ffa5a5;
+  --mint: #d6fefe;
+  --blue: #a4cbfa;
+  --pink: #f19eca;
+  --purple: #c49bf9;
+  --petrol: #67c9ca;
+  --leaf: #60b661;
+  --orange: #b6541c;
+  --error: #ba1a1a;
+  --on-error: #ffffff;
+  --error-container: #ffdad6;
+  --on-error-container: #93000a;
+  --warning: #ffe24c;
+  --on-warning: #6d5e00;
+  --warning-container: #fff1b9;
+  --on-warning-container: #524600;
+  --success: #416900;
+  --on-success: #ffffff;
+  --success-container: #d3ff98;
+  --on-success-container: #304f00;
+  --info: #3750d4;
+  --on-info: #ffffff;
+  --info-cointainer: #dee0ff;
+  --on-info-container: #1634bc;
+  --surface-dim: #dadada;
+  --on-primary-8: #ffffff14;
+  --on-primary-10: #ffffff1a;
+  --on-primary-16: #ffffff29;
+  --on-primary-50: #ffffff80;
+  --primary-on-surface-8: #135fad14;
+  --primary-on-surface-10: #135fad1a;
+  --primary-on-surface-16: #135fad29;
+  --on-secondary-8: #b8c9d714;
+  --on-secondary-10: #ffffff1a;
+  --on-secondary-16: #ffffff29;
+  --on-secondary-container-8: #22323d14;
+  --on-secondary-container-10: #22323d1a;
+  --on-secondary-container-16: #1d343a29;
+  --on-tertiary-8: #ffffff14;
+  --on-tertiary-10: #ffffff1a;
+  --on-tertiary-16: #ffffff29;
+  --on-tertiary-container-8: #ffffff14;
+  --on-tertiary-container-10: #ffffff1a;
+  --on-tertiary-container-16: #ffffff29;
+  --on-surface-8: #1a1c1c14;
+  --on-surface-10: #1a1c1c1a;
+  --on-surface-16: #30303029;
+  --on-surface-variant-8: #42484914;
+  --on-surface-variant-10: #4248491a;
+  --on-surface-variant-16: #47474729;
+  --shadow-15: #30303026;
+  --shadow-30: #3030304d;
+  --surface: #f8fafa;
+  --surface-bright: #ffffff;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f4f3f3;
+  --surface-container: #eeeeee;
+  --surface-container-high: #e8e8e8;
+  --surface-container-highest: #e2e2e2;
+  --on-surface: #1a1c1c;
+  --on-surface-variant: #424849;
+  --outline: #73787a;
+  --outline-variant: #c2c7c9;
+  --inverse-surface: #21516b;
+  --inverse-on-surface: #f1f1f1;
+  --inverse-primary: #135fad;
+  --scrim: #000000;
+  --shadow: #303030;
+}
+
+body {
+  font-family: var(--font-app), sans-serif;
+}
+
+.no-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE / old Edge */
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  height: 0; /* horizontal */
+  width: 0; /* vertical (just in case) */
+}

@@ -1,0 +1,24 @@
+{
+  "common": {
+    "search": "Search",
+    "no_results": "Your search returned no results. Please check your input.",
+    "add": "Add",
+    "required": "The input is required",
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "entries_per_page": "Entries per page"
+    },
+    "absences": "Absences",
+    "overview": "Overview",
+    "notifications": "Notifications",
+    "export": "Export",
+    "accept": "Accept"
+  },
+  "navigation": {
+    "overview": "Overview",
+    "shift_plan": "Shift Plan",
+    "employees": "Employees",
+    "qualification": "Qualification"
+  }
+}

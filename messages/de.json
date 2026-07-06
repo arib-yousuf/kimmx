@@ -1,0 +1,23 @@
+{
+  "common": {
+    "search": "Suche",
+    "no_results": "Ihre Suche ergab keine Treffer. Bitte überprüfen Sie die Eingabe.",
+    "add": "Hinzufügen",
+    "required": "Die Eingabe ist erforderlich",
+    "pagination": {
+      "previous": "Vorherige",
+      "next": "Nächste",
+      "entries_per_page": "Einträge pro Seite"
+    },
+    "absences": "Abwesenheiten",
+    "overview": "Übersicht",
+    "export": "Exportieren",
+    "accept": "Akzeptieren"
+  },
+  "navigation": {
+    "overview": "Übersicht",
+    "shift_plan": "Schichtplan",
+    "employees": "Mitarbeitende",
+    "qualification": "Qualifikation"
+  }
+}
